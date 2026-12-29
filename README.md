@@ -16,6 +16,8 @@
 
 <img src="./assets/id-dashboard.svg?v=4" width="100%" alt="TEJAS RANJEET builder ID and public dashboard: 5 hackathons, 29 repositories, 1 repo stars." />
 
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="TEJAS RANJEET 2026 3D GitHub Contributions" />
+
 <img src="./assets/connect.svg?v=4" width="100%" alt="BUILD SOMETHING GREAT. Connect using the links below." />
 
 <p align="center">
